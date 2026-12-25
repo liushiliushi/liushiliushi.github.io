@@ -17,21 +17,56 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a PhD candidate in the School of Computing at National University of Singapore (NUS), advised by Prof. [Bryan Hooi](https://bhooi.github.io/). Prior to that, I received my Master's degree at Beijing University of Posts and Telecommunications, jointly advised by Prof. [Chuan Shi](http://www.shichuan.org/) and Prof. [Xiao Wang](https://wangxiaocs.github.io/). My research interests include Large Language Models, self-evolving Agents. 
+I am a PhD candidate in the School of Computing at National University of Singapore (NUS), advised by Prof. [Bryan Hooi](https://bhooi.github.io/). Prior to that, I received my Master's degree at Beijing University of Posts and Telecommunications, jointly advised by Prof. [Chuan Shi](http://www.shichuan.org/) and Prof. [Xiao Wang](https://wangxiaocs.github.io/). I study how large language model agents learn from experience and improve over time.
 
 
 # 🔥 News
-- *2026.04*: &nbsp; Two accepted by ICML 2026
-- *2026.01*: &nbsp; One paper accepted by ICLR 2026
+- *2026.12*: &nbsp; [APEX](https://openreview.net/forum?id=ncKzSlyejW) was selected for an <strong style="color:#e74d3c">🗣️ Oral</strong> presentation at the [NeurIPS 2026 CL4FMAgents Workshop](https://neurips26-cl4fmagents.github.io/#schedule).
+- *2026.12*: &nbsp; TACT and ApodexEval appeared at NeurIPS 2026.
+- *2026.10*: &nbsp; We released [Learn2Play Bench](https://liushiliushi.github.io/learn2play-bench-website/) to test how agents learn unfamiliar games from experience.
+- *2026.10*: &nbsp; Our [personalization study](https://aclanthology.org/2026.findings-emnlp.2378/) appeared in Findings of EMNLP 2026.
+- *2026.04*: &nbsp; ICML 2026 accepted two papers, including JitRL <strong style="color:#e74d3c">🌟 Spotlight (Top 2.2%)</strong>.
+- *2026.01*: &nbsp; ICLR 2026 accepted EvoTest.
 
 
 # 📝 Publications
 
-[Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates](https://www.arxiv.org/abs/2601.18510)
+[APEX: Sustaining Exploration in Self-Evolving LLM Agents](https://openreview.net/forum?id=ncKzSlyejW)
+
+**Yibo Li**, Jiashuo Yang, Zhi Zheng, Zhiyuan Hu, Yuan Sui, Shizun Wang, Yufei He, Bryan Hooi
+
+[NeurIPS 2026 CL4FMAgents Workshop](https://neurips26-cl4fmagents.github.io/#schedule) <strong style="color:#e74d3c">🗣️ Oral</strong> · [arXiv](https://arxiv.org/abs/2605.21240)
+
+[Learn2Play Bench: How Well Do LLM Agents Learn from Experience in Unfamiliar Environments?](https://arxiv.org/abs/2610.08215)
+
+**Yibo Li**, Jinhang Qiu, Zhi Zheng, Qianyun Guo, Jiaying Wu, Shuo Ji, Bryan Hooi
+
+Preprint · [Project page](https://liushiliushi.github.io/learn2play-bench-website/)
+
+[TACT: Mitigating Overthinking and Overacting in Coding Agents via Activation Steering](https://arxiv.org/abs/2605.05980)
+
+Yuan Sui, Yulin Chen, **Yibo Li**, Xue Jiang, Yufei He, Yihong Dong, Xiaoxin He, Tianyu Gao, Bryan Hooi
+
+[NeurIPS 2026](https://neurips.cc/virtual/2026/poster/150484)
+
+[ApodexEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome](https://openreview.net/forum?id=iGWauw47NW)
+
+Fangda Ye, Yuxin Hu, Pengxiang Zhu, **Yibo Li**, Ziqi Jin, Yao Xiao, Yibo Wang, Lei Wang, Zhen Zhang, Lu Wang, Yue Deng, Bin Wang, Yifan Zhang, Liangcai Su, Xinyu Wang, He Zhao, Chen Wei, Qiang Ren, Bryan Hooi, Bo An, Shuicheng Yan, Lidong Bing
+
+[NeurIPS 2026, Evaluations and Datasets Track](https://neurips.cc/virtual/2026/poster/139149) · [arXiv (MiroEval)](https://arxiv.org/abs/2603.28407)
+
+[Towards Natural Personalization: Evaluating Long-Horizon Preference Following in Personalized User-LLM Interactions](https://arxiv.org/abs/2603.04191)
+
+Qianyun Guo, **Yibo Li**, Yue Liu, Bryan Hooi
+
+[Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.2378/)
+
+[Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates](https://arxiv.org/abs/2601.18510)
 
 **Yibo Li**, Zijie Lin, Ailin Deng, Xuan Zhang, Yufei He, Shuo Ji, Tri Cao, Bryan Hooi
 
-ICML 2026 <strong style="color:#e74d3c">🌟 Spotlight (Top 2.2%)</strong>
+ICML 2026 <strong style="color:#e74d3c">🌟 Spotlight (Top 2.2%)</strong><br>
+[ICLR 2026 MemAgents Workshop](https://openreview.net/forum?id=us2YPNouOm) <strong style="color:#e74d3c">🗣️ Oral</strong>
 
 [Memory is Reconstructed, Not Retrieved: Graph Memory for LLM Agents](https://arxiv.org/abs/2606.06036)
 
@@ -39,47 +74,29 @@ Shuo Ji, **Yibo Li**, Bryan Hooi
 
 ICML 2026
 
-[APEX: Autonomous Policy Exploration for Self-Evolving LLM Agents](https://arxiv.org/abs/2605.21240)
-
-**Yibo Li**, Jiashuo Yang, Zhi Zheng, Zhiyuan Hu, Yuan Sui, Shizun Wang, Yufei He, Bryan Hooi
-
-Preprint
-
 [WARD: Adversarially Robust Defense of Web Agents Against Prompt Injections](https://arxiv.org/abs/2605.15030)
 
 Tri Cao, Yulin Chen, Hieu Cao, **Yibo Li**, Khoi Le, Thong Nguyen, Yuexin Li, Yufei He, Yue Liu, Shuicheng Yan, Bryan Hooi
 
-Preprint
-
-[TACT: Mitigating Overthinking and Overacting in Coding Agents via Activation Steering](https://arxiv.org/abs/2605.05980)
-
-Yuan Sui, Yulin Chen, **Yibo Li**, Xue Jiang, Yufei He, Yihong Dong, Xiaoxin He, Tianyu Gao, Bryan Hooi
-
-Preprint
+[ICML 2026 AIWILD Workshop](https://openreview.net/forum?id=wjnoc49RpR)
 
 [WebAgentGuard: A Reasoning-Driven Guard Model for Detecting Prompt Injection Attacks in Web Agents](https://arxiv.org/abs/2604.12284)
 
 Yulin Chen, Tri Cao, Haoran Li, Yue Liu, **Yibo Li**, Yufei He, Le Minh Khoi, Yangqiu Song, Shuicheng Yan, Bryan Hooi
 
-Preprint
+[ICML 2026 AIWILD Workshop](https://openreview.net/forum?id=jM8p3cBjNF)
 
-[Learning to Learn-at-Test-Time: Language Agents with Learnable Adaptation Policies](https://arxiv.org/abs/2604.00830)
+[Meta-TTL: Meta-Learning Self-Improvement Policies for Language Agents](https://arxiv.org/abs/2604.00830)
 
 Zhanzhi Lou, Hui Chen, **Yibo Li**, Qian Wang, Bryan Hooi
 
 Preprint
 
-[Towards Realistic Personalization: Evaluating Long-Horizon Preference Following in Personalized User-LLM Interactions](https://arxiv.org/abs/2603.04191)
-
-Qianyun Guo, **Yibo Li**, Yue Liu, Bryan Hooi
-
-Preprint
-
-[GuardReasoner-Omni: A Reasoning-based Multi-modal Guardrail for Text, Image, and Video](https://arxiv.org/pdf/2602.03328)
+[GuardReasoner-Omni: A Reasoning-based Multi-modal Guardrail for Text, Image, Video, and Audio](https://arxiv.org/pdf/2602.03328)
 
 Zhenhao Zhu*, Yue Liu*, Yanpei Guo, Wenjie Qu, Cancan Chen, Yufei He, **Yibo Li**, Yulin Chen, Tianyi Wu, Huiying Xu, Xinzhong Zhu, Jiaheng Zhang
 
-Preprint
+[ICLR 2026 Trustworthy AI Workshop](https://openreview.net/forum?id=lMU7QgKFtk)
 
 [EvoClinician: A Self-Evolving Agent for Multi-Turn Medical Diagnosis via Test-Time Evolutionary Learning](https://arxiv.org/abs/2601.22964)
 
